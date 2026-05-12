@@ -15,3 +15,8 @@ Proof assets available for future manual or confirmed publishing:
 - `PUBLIC_TRUST_ASSETS_SITE\proof-assets\sample_minecraft_crash_report.png`
 - `PUBLIC_TRUST_ASSETS_SITE\proof-assets\sample_modpack_mini_audit.png`
 - `PUBLIC_TRUST_ASSETS_SITE\proof-assets\sample_python_debug_report.png`
+
+GitHub Pages publication status:
+- `PUBLIC_TRUST_ASSETS_SITE` local git repo created and committed.
+- Public deploy blocked because no `minecraft-micro-diagnostics` repo exists in installed GitHub repositories and `gh` is not installed.
+- Next safe owner action: create an empty GitHub repo named `minecraft-micro-diagnostics` or install/authenticate `gh`, then push the local repo and enable Pages from `main` branch root.
