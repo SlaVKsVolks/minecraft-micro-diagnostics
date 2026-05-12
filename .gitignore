@@ -1,0 +1,20 @@
+# local runtime / browser state
+BROWSER_PROFILE/
+*.log
+inbound_check_*.json
+discord_*current*.json
+
+# dependencies and generated caches
+node_modules/
+.cache/
+.parcel-cache/
+dist/
+build/
+target/
+
+# private local execution scratch
+cdp_*.js
+expr_*.js
+*_SECRET*
+*.env
+*.key

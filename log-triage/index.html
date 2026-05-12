@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Minecraft Log Triage Mini Tool</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <p class="eyebrow">Local browser processing only</p>
+    <h1>Minecraft Log Triage Mini Tool</h1>
+    <p>Paste a latest.log or crash report to classify common Minecraft crash patterns. Nothing is uploaded, no credentials are needed, and this preview is not a guaranteed fix.</p>
+  </header>
+
+  <main>
+    <section class="input-panel">
+      <div class="panel-header">
+        <h2>Paste latest.log or crash report</h2>
+        <button id="loadSample" type="button">Load sample</button>
+      </div>
+      <textarea id="logInput" spellcheck="false" placeholder="Paste latest.log or crash report here..."></textarea>
+      <div class="actions">
+        <button id="analyzeBtn" type="button">Analyze locally</button>
+        <button id="clearBtn" type="button">Clear</button>
+      </div>
+    </section>
+
+    <section class="results" aria-live="polite">
+      <h2>Result</h2>
+      <div id="summary" class="summary empty">Paste a log and click Analyze.</div>
+      <div class="result-grid">
+        <article>
+          <h3>Detected Environment</h3>
+          <dl id="environment"></dl>
+        </article>
+        <article>
+          <h3>Likely Issue Category</h3>
+          <ul id="categories"></ul>
+        </article>
+        <article>
+          <h3>Suspicious Lines</h3>
+          <ol id="suspicious"></ol>
+        </article>
+        <article>
+          <h3>First Safe Steps</h3>
+          <ol id="steps"></ol>
+        </article>
+      </div>
+    </section>
+
+    <section class="cta">
+      <h2>Need a human read?</h2>
+      <p>For a focused written diagnosis, send the full log plus Minecraft version, loader/version, and what happens when it crashes.</p>
+      <div class="cta-links">
+        <a href="https://ko-fi.com/s/f633f838e4">$5 Ko-fi quick read</a>
+        <a href="https://ko-fi.com/s/13a39a4a55">$10 Ko-fi priority diagnosis</a>
+        <a href="https://ko-fi.com/s/7ca8291a5a">$20 Ko-fi log + modlist audit</a>
+        <a href="https://www.freelancer.com/service/debugging/minecraft-crash-log-and-small-bug-diagnosis">Freelancer crash diagnosis</a>
+        <a href="https://www.freelancer.com/service/minecraft/minecraft-modpack-log-mini-audit">Freelancer modpack mini-audit</a>
+      </div>
+      <p class="fine-print">Hard limits: no guaranteed fix, no remote access, no server upload, no credentials, local browser processing only.</p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
