@@ -12,9 +12,10 @@ Static GitHub Pages package for the live Minecraft/debug diagnostic offers.
 
 ## Live Offers
 
-- Ko-fi $5 quick crash-log read: https://ko-fi.com/s/f633f838e4
-- Ko-fi $10 priority same-day diagnosis: https://ko-fi.com/s/13a39a4a55
-- Ko-fi $20 log + modlist mini-audit: https://ko-fi.com/s/7ca8291a5a
+- Ko-fi $3 quick log look / $5 fuller quick read: https://ko-fi.com/s/f633f838e4
+- Ko-fi $10 starter modpack optimization: https://ko-fi.com/s/13a39a4a55
+- Ko-fi $15 modpack mini-audit / $25 deeper scope by written confirmation: https://ko-fi.com/s/7ca8291a5a
+- Freelancer proof portfolio: https://www.freelancer.com/portfolio-items/11376465-minecraft-crash-log-sample
 - Freelancer crash diagnosis: https://www.freelancer.com/service/debugging/minecraft-crash-log-and-small-bug-diagnosis
 - Freelancer modpack mini-audit: https://www.freelancer.com/service/minecraft/minecraft-modpack-log-mini-audit
 

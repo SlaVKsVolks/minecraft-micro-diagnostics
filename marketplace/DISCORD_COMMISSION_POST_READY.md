@@ -4,11 +4,12 @@ Short version:
 Offering quick Minecraft crash-log diagnosis. Send latest.log or crash report and I will return a written read with the likely cause, suspicious line/mod/error, and first safe steps.
 
 Links:
-- $5 quick read: https://ko-fi.com/s/f633f838e4
-- $10 priority same-day diagnosis: https://ko-fi.com/s/13a39a4a55
-- $20 log + modlist mini-audit: https://ko-fi.com/s/7ca8291a5a
+- $3-$5 quick read: https://ko-fi.com/s/f633f838e4
+- $10 starter modpack optimization: https://ko-fi.com/s/13a39a4a55
+- $15-$25 log + modlist mini-audit: https://ko-fi.com/s/7ca8291a5a
 - Freelancer crash diagnosis: https://www.freelancer.com/service/debugging/minecraft-crash-log-and-small-bug-diagnosis
 - Freelancer modpack mini-audit: https://www.freelancer.com/service/minecraft/minecraft-modpack-log-mini-audit
+- Live Freelancer proof portfolio: https://www.freelancer.com/portfolio-items/11376465-minecraft-crash-log-sample
 
 What I check:
 - Forge/Fabric/NeoForge mismatch

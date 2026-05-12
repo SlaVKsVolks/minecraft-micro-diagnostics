@@ -39,3 +39,4 @@ CTA backup links:
 - Ko-fi priority: https://ko-fi.com/s/13a39a4a55
 - Ko-fi mini-audit: https://ko-fi.com/s/7ca8291a5a
 - Freelancer crash diagnosis: https://www.freelancer.com/service/debugging/minecraft-crash-log-and-small-bug-diagnosis
+- Live Freelancer proof portfolio: https://www.freelancer.com/portfolio-items/11376465-minecraft-crash-log-sample

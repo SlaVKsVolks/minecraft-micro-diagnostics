@@ -15,6 +15,7 @@ Packages:
 | Log plus modlist mini-audit | https://ko-fi.com/s/7ca8291a5a |
 | Buyer wants marketplace checkout | https://www.freelancer.com/service/debugging/minecraft-crash-log-and-small-bug-diagnosis |
 | Modpack marketplace order | https://www.freelancer.com/service/minecraft/minecraft-modpack-log-mini-audit |
+| Buyer wants proof first | https://www.freelancer.com/portfolio-items/11376465-minecraft-crash-log-sample |
 
 Deliverable:
 - Likely issue category
@@ -38,4 +39,5 @@ Boundaries:
 - Written diagnostic only unless a larger custom order is agreed
 
 Portfolio/proof:
-Use `PUBLIC_PORTFOLIO_MICRO_DIAGNOSTICS\index.html` and the sample PNGs in that folder.
+Use `PUBLIC_PORTFOLIO_MICRO_DIAGNOSTICS\index.html`, the sample PNGs in that folder, and the live Freelancer proof portfolio:
+https://www.freelancer.com/portfolio-items/11376465-minecraft-crash-log-sample

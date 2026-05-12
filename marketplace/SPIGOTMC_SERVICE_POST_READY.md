@@ -15,11 +15,12 @@ What I can check:
 - First fatal/error blocks and suspicious mod IDs/classes
 
 Order links:
-- $5 quick crash-log read: https://ko-fi.com/s/f633f838e4
-- $10 priority same-day diagnosis: https://ko-fi.com/s/13a39a4a55
-- $20 log + modlist mini-audit: https://ko-fi.com/s/7ca8291a5a
+- $3-$5 quick crash-log look: https://ko-fi.com/s/f633f838e4
+- $10 starter modpack optimization: https://ko-fi.com/s/13a39a4a55
+- $15-$25 log + modlist mini-audit: https://ko-fi.com/s/7ca8291a5a
 - Freelancer crash diagnosis: https://www.freelancer.com/service/debugging/minecraft-crash-log-and-small-bug-diagnosis
 - Freelancer modpack mini-audit: https://www.freelancer.com/service/minecraft/minecraft-modpack-log-mini-audit
+- Live Freelancer proof portfolio: https://www.freelancer.com/portfolio-items/11376465-minecraft-crash-log-sample
 
 What to send:
 - latest.log or crash report
