@@ -32,3 +32,6 @@ Static GitHub Pages package for the live Minecraft/debug diagnostic offers.
 Recommended repo name: `minecraft-micro-diagnostics`.
 
 Publish from the `main` branch root. Keep `.nojekyll` so the static folders and markdown links are served without Jekyll processing.
+## Navigation
+
+- [Parent folder](../README.md)

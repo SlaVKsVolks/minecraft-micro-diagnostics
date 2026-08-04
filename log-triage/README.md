@@ -50,3 +50,6 @@ $20 log + modlist mini-audit: https://ko-fi.com/s/7ca8291a5a
 Freelancer crash diagnosis: https://www.freelancer.com/service/debugging/minecraft-crash-log-and-small-bug-diagnosis
 Freelancer modpack mini-audit: https://www.freelancer.com/service/minecraft/minecraft-modpack-log-mini-audit
 ```
+## Navigation
+
+- [Parent folder](../README.md)
